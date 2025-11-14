@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Investimentos</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body onload="checkAuth(); carregarInvestimentos()">
+<div class="container">
+<h1>Investimentos</h1>
+<input id="invNome" placeholder="Nome do Investimento">
+<input id="invValor" placeholder="Rentabilidade (%)">
+<button onclick="addInvest()">Adicionar</button>
+<ul id="listaInv"></ul>
+<a class="btn small" href="menu.html">Voltar</a>
+</div>
+</body>
+</html>

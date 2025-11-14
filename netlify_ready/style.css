@@ -1,0 +1,7 @@
+
+body { font-family: Arial; background:#f9f5ef; margin:0; padding:0; }
+.container { max-width:400px; margin:auto; padding:20px; text-align:center; }
+button, .btn { background:#ff7a00; color:white; padding:10px; border:none; margin:5px; cursor:pointer; display:block; }
+input { width:100%; padding:10px; margin:5px 0; }
+.chatbox { border:1px solid #ccc; height:250px; overflow:auto; padding:10px; background:white; text-align:left; }
+.small { width:120px; margin:auto; }
